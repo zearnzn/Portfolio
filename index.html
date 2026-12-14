@@ -234,13 +234,13 @@
   .contact h2{font-size:clamp(26px,4vw,44px);line-height:1.35;max-width:20ch}
   .contact p{margin:14px 0 30px;max-width:48ch;color:var(--muted);font-size:14.5px;line-height:1.85}
   .contact-list{border-top:1px solid var(--rule);max-width:640px}
-  .contact-list a,.contact-list span{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--rule-soft);font-size:14px;color:var(--ink-2);transition:color .2s}
+  .contact-list > a,.contact-list > span{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--rule-soft);font-size:14px;color:var(--ink-2);transition:color .2s}
   .contact-list i{font-style:normal;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
   .contact-list em{font-style:normal;font-family:var(--serif);letter-spacing:-.01em;word-break:break-all}
   .contact-list .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--faint)}
   .contact-list a:hover{color:var(--accent)}
   .contact-list a:hover .go{color:var(--accent)}
-  @media (max-width:560px){.contact-list a,.contact-list span{grid-template-columns:78px minmax(0,1fr);gap:12px}.contact-list .go{display:none}}
+  @media (max-width:560px){.contact-list > a,.contact-list > span{grid-template-columns:78px minmax(0,1fr);gap:12px}.contact-list .go{display:none}}
 
   footer{border-top:1px solid var(--rule);padding:24px 0 calc(28px + env(safe-area-inset-bottom))}
   .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--faint);text-transform:uppercase}
