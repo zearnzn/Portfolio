@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="콘텐츠·커머스·플랫폼·병의원 현장에서 일하며 남긴 기록과, 반복되는 일을 줄이려고 직접 만든 도구를 모은 박지연의 포트폴리오.">
+<meta name="description" content="마케팅 실무 6년 10개월. 커머스 MD·엔터테인먼트·상가 인테리어 플랫폼·병의원에서 콘텐츠를 기획하고 운영해 온 기록입니다.">
 <meta property="og:title" content="박지연 · 마케터 포트폴리오">
-<meta property="og:description" content="콘텐츠를 기획하고, 직접 만들고, 끝까지 마무리합니다. 2020–2026 현장 기록.">
+<meta property="og:description" content="기획부터 촬영·편집·광고 집행까지 직접 해 왔습니다. 2020–2026 근무 기록.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F5F2EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,7 @@
     color:var(--ink);
   }
   h1 .accent{color:var(--accent)}
-  .hero-lead{margin:0 0 30px;max-width:50ch;color:var(--ink-2);font-size:15.5px;line-height:1.85}
+  .hero-lead{margin:0 0 30px;max-width:52ch;color:var(--ink-2);font-size:15.5px;line-height:1.85}
   .hero-lead b{font-weight:600;color:var(--ink)}
   .byline{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:0}
   .byline .name{font-family:var(--serif);font-size:15px;font-weight:500}
@@ -151,12 +151,32 @@
   .now span{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--faint);white-space:nowrap}
   .now i{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:2px}
 
-  /* ── entries (work / tools) ── */
+  /* ── career table ── */
+  .career{margin:34px 0 8px;border-top:1px solid var(--rule)}
+  .career table{width:100%;border-collapse:collapse;table-layout:fixed}
+  .career col.c-period{width:150px}
+  .career col.c-company{width:170px}
+  .career th{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:400;text-align:left;padding:11px 12px 11px 0}
+  .career td{padding:13px 12px 13px 0;border-top:1px solid var(--rule-soft);vertical-align:top;font-size:13px;color:var(--muted);line-height:1.65}
+  .career td.period{font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:var(--faint);padding-top:15px;white-space:nowrap}
+  .career td.company{font-family:var(--serif);font-size:13.5px;letter-spacing:-.02em;color:var(--ink)}
+  .career tr.now td.company{color:var(--accent)}
+  .career-note{margin:12px 0 0;font-size:11.5px;color:var(--faint);line-height:1.7}
+  @media (max-width:700px){
+    .career col.c-period,.career col.c-company{width:auto}
+    .career thead{display:none}
+    .career tbody tr{display:block;padding:13px 0;border-top:1px solid var(--rule-soft)}
+    .career td{display:block;padding:0;border:0}
+    .career td.period{padding:0 0 3px;font-size:9.5px}
+    .career td.company{padding:0 0 2px;font-size:14px}
+    .career td.duty{font-size:12.5px;line-height:1.6}
+  }
+
+  /* ── entries ── */
   .entry{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(22px,3.4vw,44px);padding:clamp(34px,4.4vw,52px) 0;border-top:1px solid var(--rule-soft);align-items:start}
   .entry.rev{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}
   .entry.wide{grid-template-columns:minmax(0,1fr);gap:26px}
   .entry.wide .entry-body{max-width:72ch}
-  .entry.wide .gallery{margin-bottom:0}
   .entry:first-of-type{border-top:0;padding-top:clamp(26px,3vw,34px)}
   .entry.rev .entry-media{order:2}
   .entry.rev .entry-body{order:1}
@@ -175,10 +195,6 @@
   .links{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:4px}
   .links a{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:2px;transition:color .2s,border-color .2s}
   .links a:hover{color:var(--accent);border-color:var(--accent)}
-  .meta{margin:16px 0 0;display:grid;gap:6px;border-top:1px solid var(--rule-soft);padding-top:14px}
-  .meta div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;font-size:12px;color:var(--muted);line-height:1.6}
-  .meta dt{font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--faint);text-transform:uppercase;padding-top:3px}
-  .meta dd{margin:0}
   @media (max-width:1100px){
     .entry,.entry.rev,.entry.wide{grid-template-columns:minmax(0,1fr)}
     .entry.rev .entry-media,.entry.rev .entry-body{order:0}
@@ -192,42 +208,25 @@
   figure.shot:hover{border-color:rgba(21,19,15,.34);background:#fff;box-shadow:0 16px 38px -30px rgba(21,19,15,.6)}
   figure.shot:hover figcaption .z{color:var(--accent)}
   figure.shot:focus-visible{border-color:var(--accent)}
-  .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
-  .gallery figure.shot img{aspect-ratio:16/10;object-fit:cover;object-position:top center}
-  @media (max-width:640px){.gallery{grid-template-columns:minmax(0,1fr)}}
 
-  .note{margin:26px 0 0;padding:20px 22px;border:1px solid var(--rule);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Cpath d='M0 0h6v6H0z' fill='%23F5F2EB'/%3E%3C/svg%3E")}
-  .note h4{margin:0 0 8px;font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:-.02em}
-  .note p{margin:0;font-size:13.5px;line-height:1.8;color:var(--muted)}
-
-  /* ── legacy list ── */
-  .legacy{margin-top:clamp(34px,4vw,46px);border-top:1px solid var(--rule);padding-top:22px}
-  .legacy h3{margin:0 0 12px;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--faint);font-weight:400;text-transform:uppercase}
-  .legacy ul{list-style:none;margin:0;padding:0;max-width:70ch}
-  .legacy li{display:grid;grid-template-columns:132px 108px minmax(0,1fr);gap:14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--rule-soft);font-size:12.5px;color:var(--muted)}
-  .legacy li:first-child{border-top:0}
-  .legacy .d{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;color:var(--faint);white-space:nowrap}
-  .legacy .n{font-family:var(--serif);font-size:13px;color:var(--ink-2);letter-spacing:-.01em}
-  @media (max-width:620px){
-    .legacy li{grid-template-columns:minmax(0,1fr);gap:2px}
-    .legacy .n{font-size:13.5px}
-  }
-
-  /* ── approach ── */
+  /* ── 방식 · 강점 ── */
   .approach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,52px)}
-  .principles{list-style:none;margin:0;padding:0;counter-reset:p}
-  .principles li{counter-increment:p;display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;padding:0 0 20px}
+  .principles{list-style:none;margin:32px 0 0;padding:0;counter-reset:p}
+  .principles li{counter-increment:p;display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;padding:0 0 22px}
   .principles li:last-child{padding-bottom:0}
   .principles li::before{content:"0" counter(p);font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--accent);padding-top:4px}
   .principles b{display:block;font-family:var(--serif);font-size:14.5px;font-weight:500;letter-spacing:-.02em;margin-bottom:3px}
   .principles p{margin:0;font-size:13px;line-height:1.75;color:var(--muted)}
-  .tools{border-top:1px solid var(--rule)}
+  .tools{border-top:1px solid var(--rule);margin-top:32px}
   .tools h3{margin:0;padding:18px 0 2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--faint);font-weight:400;text-transform:uppercase}
   .tools dl{margin:0;padding:0}
-  .tools div{display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--rule-soft)}
+  .tools div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--rule-soft)}
   .tools dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--faint);text-transform:uppercase;padding-top:3px}
   .tools dd{margin:0;font-size:13px;color:var(--ink-2);line-height:1.7}
-  @media (max-width:820px){.approach{grid-template-columns:minmax(0,1fr);gap:34px}}
+  @media (max-width:820px){.approach{grid-template-columns:minmax(0,1fr);gap:34px}.tools{margin-top:4px}}
+
+  .worklog{margin-top:clamp(34px,4vw,48px);border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,32px);max-width:760px}
+  .worklog p{margin:0 0 18px;font-size:14px;line-height:1.85;color:var(--muted)}
 
   /* ── contact ── */
   .contact{padding-bottom:clamp(50px,6vw,80px)}
@@ -240,7 +239,10 @@
   .contact-list .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--faint)}
   .contact-list a:hover{color:var(--accent)}
   .contact-list a:hover .go{color:var(--accent)}
-  @media (max-width:560px){.contact-list > a,.contact-list > span{grid-template-columns:78px minmax(0,1fr);gap:12px}.contact-list .go{display:none}}
+  @media (max-width:560px){
+    .contact-list > a,.contact-list > span{grid-template-columns:78px minmax(0,1fr);gap:12px}
+    .contact-list .go{display:none}
+  }
 
   footer{border-top:1px solid var(--rule);padding:24px 0 calc(28px + env(safe-area-inset-bottom))}
   .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--faint);text-transform:uppercase}
@@ -277,8 +279,8 @@
       <ul>
         <li><a href="#about" data-nav="about"><small>01</small>소개</a></li>
         <li><a href="#work" data-nav="work"><small>02</small>경력</a></li>
-        <li><a href="#make" data-nav="make"><small>03</small>도구</a></li>
-        <li><a href="#approach" data-nav="approach"><small>04</small>방식</a></li>
+        <li><a href="#channels" data-nav="channels"><small>03</small>채널</a></li>
+        <li><a href="#strengths" data-nav="strengths"><small>04</small>강점</a></li>
         <li><a href="#contact" data-nav="contact"><small>05</small>연락</a></li>
       </ul>
     </nav>
@@ -294,8 +296,8 @@
         <div>
           <p class="eyebrow mono">2020 – 2026 · Seoul</p>
           <h1>콘텐츠를 기획하고,<br>직접 만들고,<br>끝까지 <span class="accent">마무리</span>합니다.</h1>
-          <p class="hero-lead">콘텐츠 사업자이자 마케터입니다. 인스타그램 채널 네 개를 직접 운영하고, <b>압구정 소재 피부과</b>의 홈페이지·광고·블로그·유튜브를 맡고 있습니다. 기획부터 촬영·편집·집행·검수까지 한 사람이 끝내는 일이 많아서, 반복되는 일은 직접 도구로 만들어 줄여 왔습니다.</p>
-          <p class="byline"><span class="name">박지연</span><span class="slash">/</span><span class="mono">Marketer · Content Director</span></p>
+          <p class="hero-lead">마케팅 실무를 6년 넘게 했습니다. 주얼리 쇼핑몰 MD로 시작해 엔터테인먼트와 상가 인테리어 플랫폼을 거쳤고, 지금은 <b>압구정 소재 피부과</b>에서 홈페이지·광고·블로그·유튜브를 맡고 있습니다. 기획, 촬영, 편집, 광고 집행, 업로드까지 한 사람이 끝내는 일이 많았습니다.</p>
+          <p class="byline"><span class="name">박지연</span><span class="slash">/</span><span class="mono">Marketer · Content</span></p>
         </div>
         <figure class="portrait">
           <img src="assets/profile.jpg" alt="박지연 프로필 사진" width="384" height="384" fetchpriority="high">
@@ -304,10 +306,10 @@
       </div>
 
       <div class="facts">
-        <div class="fact"><span class="mono">Career</span><b>4년 6개월</b><span>실무 경력 (총 6년 10개월)</span></div>
-        <div class="fact"><span class="mono">Channels</span><b>인스타그램 4개</b><span>직접 운영 · 팔로워 1.5만</span></div>
-        <div class="fact"><span class="mono">Now</span><b>압구정 소재 피부과</b><span>홈페이지 · 퍼포먼스 · 유튜브</span></div>
-        <div class="fact"><span class="mono">Study</span><b>동의대학교</b><span>광고홍보학과 졸업</span></div>
+        <div class="fact"><span class="mono">Career</span><b>6년 10개월</b><span>중복 기간 제외 4년 6개월</span></div>
+        <div class="fact"><span class="mono">Now</span><b>압구정 소재 피부과</b><span>홈페이지 · 광고 · 블로그 · 유튜브</span></div>
+        <div class="fact"><span class="mono">Channels</span><b>채널 4개 운영</b><span>개인 채널 1.5만 포함</span></div>
+        <div class="fact"><span class="mono">Work</span><b>서울 종로</b><span>내근 병행 · 재택 협업 가능</span></div>
       </div>
     </div>
   </section>
@@ -319,15 +321,16 @@
       <div class="reveal">
         <h2>만드는 일과 알리는 일 사이에서</h2>
         <div class="about-body">
-          <p>광고홍보학과를 나와 커머스·엔터테인먼트·플랫폼·병의원을 거쳤습니다. 주얼리 쇼핑몰에서 모델과 MD를 함께 하던 시절부터 지금의 병원 마케팅까지, 제 일은 늘 <b>만드는 쪽</b>과 <b>알리는 쪽</b> 사이에 있었습니다.</p>
-          <p>혼자 일하는 시간이 길어지면서 손이 부족해졌습니다. 그래서 클로드로 업무 허브와 자동화 도구를 직접 만들고, 영상 AI로 숏폼을 만드는 쪽으로 일을 옮겨 왔습니다. 좋아하는 걸 파고드는 데는 오래 걸리지만 마무리를 자주 미뤄 왔기 때문에, 요즘은 하루의 기준을 <b>'끝낸 일'</b>에 둡니다.</p>
+          <p>동의대학교 광고홍보학과를 나왔습니다. 주얼리 쇼핑몰에서 모델과 MD를 같이 하던 때부터 지금 병원 마케팅까지, 제 일은 늘 만드는 쪽과 알리는 쪽 사이에 있었습니다. 상품 사진을 찍고, 상세페이지를 만들고, 채널에 올리고, 반응을 보고 다음 것을 정했습니다.</p>
+          <p>혼자 맡는 일이 많았습니다. 병원에서는 홈페이지 문구부터 배너 시안, 광고 소재, 블로그 글, 유튜브 촬영까지 저 한 사람이 처리합니다. 그렇게 일하다 보니 일정을 미리 짜 두고, 같은 일을 두 번 하지 않게 정리하는 쪽으로 손이 갔습니다. 편집과 자료 정리에는 AI를 곁들여 시간을 아끼고, 그 시간을 기획과 검수에 씁니다.</p>
+          <p>일이 없는 시간에는 책을 읽고 영상을 모읍니다. 좋아하는 걸 파고드는 편이라 기획할 때 꺼낼 재료가 잘 마르지 않습니다. 대신 마무리를 미루는 버릇이 있어서, 요즘은 하루의 기준을 '끝낸 일'에 두고 있습니다.</p>
         </div>
-        <p class="pull">자동화는 속도를, 판단은 사람이 맡습니다.<br>흐름에는 늘 사람이 확인하는 지점을 남깁니다.</p>
+        <p class="pull">기획은 좋아하는데 마무리가 약했습니다.<br>그래서 요즘은 마감을 기준으로 일합니다.</p>
         <div class="now">
-          <div><div><b>압구정 소재 피부과</b><i>홈페이지 · 퍼포먼스 광고 · 블로그 · 유튜브 마케팅</i></div><span>현재</span></div>
-          <div><div><b>@zearnzn_</b><i>개인 채널 4개 운영 — 기획·촬영·편집·업로드</i></div><span>현재</span></div>
-          <div><div><b>위치윗치 @wh_witch_</b><i>쇼핑몰 브랜드 콘텐츠 · 룩북 릴스</i></div><span>현재</span></div>
-          <div><div><b>외주 운영</b><i>인플루언서 시딩 캠페인 · 콘텐츠 대행</i></div><span>상시</span></div>
+          <div><div><b>압구정 소재 피부과</b><i>홈페이지 · 퍼포먼스 광고 · 블로그 · 유튜브</i></div><span>현재</span></div>
+          <div><div><b>개인 라이프스타일 채널 (1.5만)</b><i>기획 · 촬영 · 편집 · 업로드</i></div><span>현재</span></div>
+          <div><div><b>쇼핑몰 브랜드 콘텐츠</b><i>룩북 · 코디 릴스, 채용공고 디자인</i></div><span>현재</span></div>
+          <div><div><b>인플루언서 시딩 · DM 실무</b><i>캠페인 후보 정리부터 응대·보고까지</i></div><span>상시</span></div>
         </div>
       </div>
     </div>
@@ -336,19 +339,37 @@
   <!-- ─────────── 02 work ─────────── -->
   <section id="work">
     <div class="wrap sec">
-      <div class="sec-side reveal"><span class="num">02</span><span class="lbl">경력과 채널</span></div>
+      <div class="sec-side reveal"><span class="num">02</span><span class="lbl">경력</span></div>
       <div class="reveal">
-        <h2>현장에서 운영한 채널과 프로젝트</h2>
-        <p class="lead">커머스·엔터테인먼트·플랫폼·병의원을 거치며 실제로 운영한 채널입니다. 화면을 누르면 크게 볼 수 있습니다.</p>
+        <h2>일해 온 곳</h2>
+        <p class="lead">근무 기간과 맡은 일을 먼저 정리했습니다. 아래에는 실제로 운영한 채널 화면을 함께 두었고, 화면을 누르면 크게 볼 수 있습니다.</p>
+
+        <div class="career">
+          <table>
+            <caption class="sr">근무 경력</caption>
+            <colgroup><col class="c-period"><col class="c-company"><col></colgroup>
+            <thead><tr><th scope="col">기간</th><th scope="col">회사</th><th scope="col">담당 업무</th></tr></thead>
+            <tbody>
+              <tr class="now"><td class="period">현재</td><td class="company">압구정 소재 피부과</td><td class="duty">마케팅 총괄 · 홈페이지·퍼포먼스 광고·블로그·유튜브</td></tr>
+              <tr><td class="period">2023.12 – 2025.02</td><td class="company">큐플레이스</td><td class="duty">상가 인테리어 플랫폼·블로그 운영, 포스팅</td></tr>
+              <tr><td class="period">2023.12 – 2024.01</td><td class="company">나의마음은</td><td class="duty">상세페이지 디자인, 스토어·SNS 관리</td></tr>
+              <tr><td class="period">2023.08 – 2023.11</td><td class="company">제이피미디어</td><td class="duty">엔터테인먼트 팬 마케팅 기획</td></tr>
+              <tr><td class="period">2022.02 – 2023.06</td><td class="company">바이브루니</td><td class="duty">여성의류 쇼핑몰 메인 MD</td></tr>
+              <tr><td class="period">2021.01 – 2021.06</td><td class="company">데코라존</td><td class="duty">양말 브랜드 MD · 웹디자이너</td></tr>
+              <tr><td class="period">2020.09 – 2023.10</td><td class="company">모던맨션</td><td class="duty">주얼리 쇼핑몰 모델 겸 MD, 상품 기획·촬영·SNS</td></tr>
+            </tbody>
+          </table>
+          <p class="career-note">총 6년 10개월, 중복 기간 제외 4년 6개월입니다. 이 밖에 iME엔터테인먼트에서 해외 바이어·협업 제안 업무를 맡았고, 아래에 함께 적었습니다.</p>
+        </div>
 
         <!-- 01 clinic -->
         <article class="entry">
           <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-yeline-web.jpg" data-cap="압구정 소재 피부과 · 홈페이지" data-note="피부 고민을 검색어로 입력하는 첫 화면. 구조·문구·검색 유입을 함께 정리했습니다." aria-label="병원 홈페이지 화면 크게 보기">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/work-yeline-web.jpg" data-cap="압구정 소재 피부과 · 홈페이지" data-note="피부 고민을 검색어로 입력하는 첫 화면. 구조와 문구, 검색 유입을 함께 정리했습니다." aria-label="병원 홈페이지 화면 크게 보기">
               <img src="assets/work-yeline-web.jpg" alt="병의원 홈페이지 첫 화면 캡처" width="1700" height="887" loading="lazy" decoding="async">
-              <figcaption><span>홈페이지 · 첫 화면</span><span class="z">크게 보기</span></figcaption>
+              <figcaption><span>홈페이지 첫 화면</span><span class="z">크게 보기</span></figcaption>
             </figure>
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-yeline-youtube.jpg" data-cap="압구정 소재 피부과 · 유튜브 채널" data-note="기획·촬영·편집 디렉팅과 의료광고 심의 기준 표현 검수까지 맡았습니다." aria-label="병원 유튜브 채널 화면 크게 보기">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/work-yeline-youtube.jpg" data-cap="압구정 소재 피부과 · 유튜브 채널" data-note="기획·촬영·편집 디렉팅과 의료광고 심의 기준에 맞춘 표현 검수까지 맡았습니다." aria-label="병원 유튜브 채널 화면 크게 보기">
               <img src="assets/work-yeline-youtube.jpg" alt="병의원 유튜브 채널 화면 캡처" width="1326" height="940" loading="lazy" decoding="async">
               <figcaption><span>유튜브 채널</span><span class="z">크게 보기</span></figcaption>
             </figure>
@@ -358,10 +379,10 @@
             <h3>압구정 소재 피부과</h3>
             <p class="role">마케팅 총괄 · 홈페이지 · 퍼포먼스 · 유튜브</p>
             <ul>
-              <li>홈페이지 최적화와 <b>SEO</b> 구조·문구 개선</li>
-              <li>카카오·네이버·메타·구글 <b>4개 매체</b> 소재 기획·집행·성과 분석</li>
+              <li>홈페이지 구조와 문구를 정리하고 <b>검색 유입(SEO)</b>을 개선했습니다</li>
+              <li>카카오·네이버·메타·구글 <b>4개 매체</b> 소재 기획·집행, 매체별 성과 비교</li>
               <li>배너·전후사진·이벤트 페이지 포토샵 작업, 블로그 기획·작성</li>
-              <li>유튜브 기획·촬영·편집 디렉팅과 <b>의료광고 심의</b> 기준 표현 검수</li>
+              <li>유튜브 기획·촬영·편집 디렉팅, <b>의료광고 심의</b> 기준에 맞춘 표현 검수</li>
             </ul>
             <div class="links">
               <a href="https://yeline-cell.com/" target="_blank" rel="noopener">홈페이지 ↗</a>
@@ -370,105 +391,64 @@
           </div>
         </article>
 
-        <!-- 02 zearnzn -->
+        <!-- 02 qplace -->
         <article class="entry rev">
           <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-zearnzn.jpg" data-cap="개인 채널 @zearnzn_" data-note="기록루틴 · 랜선집들이 · 집순인팁 시리즈를 릴스와 쇼츠로 만들고 있습니다." aria-label="개인 인스타그램 채널 화면 크게 보기">
-              <img src="assets/work-zearnzn.jpg" alt="개인 인스타그램 채널 프로필과 피드 캡처" width="951" height="935" loading="lazy" decoding="async">
-              <figcaption><span>@zearnzn_ · 프로필</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-          </div>
-          <div class="entry-body">
-            <div class="e-head"><span class="e-idx">02</span><span class="e-period">현재</span></div>
-            <h3>개인 채널 @zearnzn_</h3>
-            <p class="role">팔로워 1.5만 · 기록루틴 · 집순인팁 · 브랜드 협업</p>
-            <ul>
-              <li>릴스·쇼츠 <b>기획·촬영·편집</b> — 기록루틴 · 랜선집들이 · 집순인팁</li>
-              <li>브랜드 협업 제안·응대, 시즌 캠페인 기획</li>
-              <li>노션 콘텐츠 캘린더로 채널별 일정·상태를 한곳에서 관리</li>
-              <li>메인–서브 채널을 3단으로 연결하는 시즌 기획</li>
-            </ul>
-            <div class="links"><a href="https://www.instagram.com/zearnzn_/" target="_blank" rel="noopener">@zearnzn_ ↗</a></div>
-          </div>
-        </article>
-
-        <!-- 03 which witch -->
-        <article class="entry">
-          <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-wh-witch.jpg" data-cap="위치윗치 @wh_witch_" data-note="룩북·코디 릴스와 채용공고 슬라이드. 브랜드 무드에 맞춰 톤과 타이포를 잡았습니다." aria-label="위치윗치 인스타그램 화면 크게 보기">
-              <img src="assets/work-wh-witch.jpg" alt="위치윗치 인스타그램 프로필과 룩북 피드 캡처" width="951" height="935" loading="lazy" decoding="async">
-              <figcaption><span>@wh_witch_ · 룩북 피드</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-          </div>
-          <div class="entry-body">
-            <div class="e-head"><span class="e-idx">03</span><span class="e-period">현재</span></div>
-            <h3>위치윗치 <span style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--faint)">WHICH WITCH</span></h3>
-            <p class="role">쇼핑몰 브랜드 콘텐츠 · 룩북 릴스</p>
-            <ul>
-              <li>브랜드 인스타그램 콘텐츠 기획·촬영·편집, <b>룩북·코디 릴스</b></li>
-              <li>채용공고 4장 슬라이드 디자인 — 브랜드 무드에 맞춘 톤·타이포</li>
-              <li><b>샘플 요청 관리 앱을 직접 제작</b>해 업체별 요청 메시지·사이즈 입력을 자동화</li>
-            </ul>
-            <div class="links"><a href="https://www.instagram.com/wh_witch_/" target="_blank" rel="noopener">@wh_witch_ ↗</a></div>
-          </div>
-        </article>
-
-        <!-- 04 qplace -->
-        <article class="entry rev">
-          <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-qplace.jpg" data-cap="큐플레이스 @qplace.kr" data-note="7,000개 상업공간 포트폴리오를 블로그와 SNS 콘텐츠로 노출했습니다." aria-label="큐플레이스 인스타그램 화면 크게 보기">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/work-qplace.jpg" data-cap="큐플레이스 · 인스타그램" data-note="7,000개 상업공간 포트폴리오를 블로그와 SNS 콘텐츠로 풀어냈습니다." aria-label="큐플레이스 인스타그램 화면 크게 보기">
               <img src="assets/work-qplace.jpg" alt="큐플레이스 인스타그램 프로필과 공간 사진 피드 캡처" width="951" height="935" loading="lazy" decoding="async">
               <figcaption><span>@qplace.kr · 공간 피드</span><span class="z">크게 보기</span></figcaption>
             </figure>
           </div>
           <div class="entry-body">
-            <div class="e-head"><span class="e-idx">04</span><span class="e-period">2023.12 – 2025.02</span></div>
+            <div class="e-head"><span class="e-idx">02</span><span class="e-period">2023.12 – 2025.02</span></div>
             <h3>큐플레이스</h3>
             <p class="role">상가 인테리어 플랫폼 · 블로그 · SNS 콘텐츠</p>
             <ul>
-              <li>상가 인테리어 플랫폼과 블로그 운영·포스팅</li>
-              <li><b>7,000개 상업공간 포트폴리오</b>를 SNS 콘텐츠로 노출</li>
-              <li>브랜드·공간 사진을 활용한 SNS 콘텐츠 기획·작성</li>
+              <li>상가 인테리어 플랫폼과 블로그를 운영하고 포스팅했습니다</li>
+              <li><b>7,000개 상업공간 포트폴리오</b>를 SNS 콘텐츠로 풀어냈습니다</li>
+              <li>공간 사진과 브랜드 자료로 콘텐츠 기획·작성</li>
+              <li>1년 3개월 근무하며 신규 공간이 올라올 때마다 소재로 정리</li>
             </ul>
             <div class="links"><a href="https://www.instagram.com/qplace.kr" target="_blank" rel="noopener">@qplace.kr ↗</a></div>
           </div>
         </article>
 
-        <!-- 05 modern mansion -->
+        <!-- 03 modern mansion -->
         <article class="entry">
           <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-modern-mansion.jpg" data-cap="모던맨션 @modern__mansion" data-note="3년 2개월, 제품 착용컷과 룩 연출 촬영을 직접 하고 인스타그램을 운영했습니다." aria-label="모던맨션 인스타그램 화면 크게 보기">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/work-modern-mansion.jpg" data-cap="모던맨션 · 인스타그램" data-note="제품 착용컷과 룩 연출 촬영을 직접 하고 채널을 운영했습니다." aria-label="모던맨션 인스타그램 화면 크게 보기">
               <img src="assets/work-modern-mansion.jpg" alt="모던맨션 인스타그램 프로필과 주얼리 착용컷 피드 캡처" width="951" height="935" loading="lazy" decoding="async">
-              <figcaption><span>@modern__mansion · 주얼리 착용컷</span><span class="z">크게 보기</span></figcaption>
+              <figcaption><span>@modern__mansion · 착용컷</span><span class="z">크게 보기</span></figcaption>
             </figure>
           </div>
           <div class="entry-body">
-            <div class="e-head"><span class="e-idx">05</span><span class="e-period">2020.09 – 2023.10</span></div>
+            <div class="e-head"><span class="e-idx">03</span><span class="e-period">2020.09 – 2023.10</span></div>
             <h3>모던맨션</h3>
             <p class="role">주얼리 쇼핑몰 모델 겸 MD · 촬영 · SNS</p>
             <ul>
-              <li>주얼리 쇼핑몰 <b>모델 겸 MD</b> — 상품 기획·촬영·SNS 관리</li>
-              <li>제품 착용컷·룩 연출 촬영과 인스타그램 운영</li>
-              <li>3년 2개월간 상품 기획·촬영·SNS 관리 담당</li>
+              <li>3년 2개월 동안 <b>모델과 MD를 함께</b> 했습니다</li>
+              <li>제품 착용컷과 룩 연출 촬영을 직접 진행</li>
+              <li>상품 기획과 촬영, 인스타그램 운영까지 담당</li>
+              <li>신상품 컷을 채널과 스토어에 맞게 다시 정리해 올렸습니다</li>
             </ul>
             <div class="links"><a href="https://www.instagram.com/modern__mansion" target="_blank" rel="noopener">@modern__mansion ↗</a></div>
           </div>
         </article>
 
-        <!-- 06 iME -->
+        <!-- 04 iME -->
         <article class="entry rev">
           <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/work-ime.jpg" data-cap="iME엔터테인먼트 · DreamNote 공식 유튜브" data-note="구독 10.7만·영상 779개 채널의 콘텐츠 운영과 바이럴을 지원했습니다." aria-label="DreamNote 유튜브 채널 화면 크게 보기">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/work-ime.jpg" data-cap="iME엔터테인먼트 · DreamNote 공식 유튜브" data-note="구독 10.7만·영상 779개 채널의 콘텐츠 운영과 바이럴을 도왔습니다." aria-label="DreamNote 유튜브 채널 화면 크게 보기">
               <img src="assets/work-ime.jpg" alt="DreamNote 공식 유튜브 채널 화면 캡처" width="1326" height="940" loading="lazy" decoding="async">
               <figcaption><span>DreamNote · 유튜브 채널</span><span class="z">크게 보기</span></figcaption>
             </figure>
           </div>
           <div class="entry-body">
-            <div class="e-head"><span class="e-idx">06</span><span class="e-period">Entertainment</span></div>
+            <div class="e-head"><span class="e-idx">04</span><span class="e-period">프로젝트</span></div>
             <h3>iME엔터테인먼트</h3>
             <p class="role">해외 바이어 · 협업 제안 · DreamNote 유튜브</p>
             <ul>
-              <li>해외 바이어·협업팀 <b>제안 및 관리</b></li>
+              <li>해외 바이어와 협업팀 제안서를 만들고 진행을 관리했습니다</li>
               <li>자체 콘텐츠 기획·촬영</li>
               <li>DreamNote 유튜브 바이럴 — 구독 <b>10.7만</b>·영상 779개 채널 운영 지원</li>
             </ul>
@@ -476,166 +456,102 @@
           </div>
         </article>
 
-        <div class="legacy">
-          <h3>그 외 실무 경력</h3>
-          <ul>
-            <li><span class="d">2023.12 – 2024.01</span><span class="n">나의마음은</span><span>상세페이지 디자인 · 스토어·SNS 관리</span></li>
-            <li><span class="d">2023.08 – 2023.11</span><span class="n">제이피미디어</span><span>엔터테인먼트 팬 마케팅 기획</span></li>
-            <li><span class="d">2022.02 – 2023.06</span><span class="n">바이브루니</span><span>여성의류 쇼핑몰 메인 MD</span></li>
-            <li><span class="d">2021.01 – 2021.06</span><span class="n">데코라존</span><span>양말 브랜드 MD · 웹디자이너</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─────────── 03 make ─────────── -->
-  <section id="make">
-    <div class="wrap sec">
-      <div class="sec-side reveal"><span class="num">03</span><span class="lbl">직접 만든 도구</span></div>
-      <div class="reveal">
-        <h2>반복되는 일은 직접 만들어 씁니다</h2>
-        <p class="lead">같은 일을 두 번 하지 않으려고 만든 화면들입니다. 클로드로 기획하고, 코드를 쓰고, 배포까지 직접 했습니다.</p>
-
-        <!-- ZNIVERSE -->
-        <article class="entry">
-          <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/zniverse-refs.jpg" data-cap="ZNIVERSE · 레퍼런스 아카이브" data-note="저장한 영상이 주간 단위로 쌓이고, 플랫폼·주제·계정으로 다시 좁혀 봅니다." aria-label="ZNIVERSE 레퍼런스 아카이브 화면 크게 보기">
-              <img src="assets/zniverse-refs.jpg" alt="ZNIVERSE 레퍼런스 아카이브 화면 캡처" width="1200" height="611" loading="lazy" decoding="async">
-              <figcaption><span>레퍼런스 아카이브</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-            <figure class="shot" tabindex="0" role="button" data-src="assets/zniverse-hub.jpg" data-cap="ZNIVERSE · 업무 허브" data-note="하루·주·월 시간 블록 화면. 일정과 기록은 개인정보 보호를 위해 흐림 처리했습니다." aria-label="ZNIVERSE 업무 허브 화면 크게 보기">
-              <img src="assets/zniverse-hub.jpg" alt="ZNIVERSE 업무 허브 주간 시간 블록 화면 (개인 일정은 흐림 처리)" width="1600" height="835" loading="lazy" decoding="async">
-              <figcaption><span>업무 허브 · 주간 블록</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-          </div>
-          <div class="entry-body">
-            <div class="e-head"><span class="e-idx">01</span><span class="e-period">2026</span></div>
-            <h3>ZNIVERSE</h3>
-            <p class="role">LIFE + WORK 통합 업무 허브 · 기획·구현·배포 1인</p>
-            <p class="desc">캘린더·노션·슬랙에 흩어진 일정과 할 일을 매일 손으로 옮겨 적고 있었습니다. LIFE와 WORK를 한 화면에 두고 하루·주·월 단위로 시간 블록을 잡는 대시보드를 직접 만들었습니다.</p>
-            <ul>
-              <li>Google Calendar <b>양방향 동기화</b> — 허브에서 고친 일정이 실제 캘린더와 어긋나지 않게 운영</li>
-              <li>Notion API로 문서·규칙, Slack으로 알림·보고 연결</li>
-              <li>외출·이동 시간 자동 계산, 하루/주/월 뷰</li>
-              <li>Claude Code로 기획·설계·코드 작성·Vercel 배포까지</li>
-            </ul>
-            <dl class="meta">
-              <div><dt>Stack</dt><dd>Claude Code · Vercel · GitHub · Google Calendar API · Notion API · Slack</dd></div>
-              <div><dt>Link</dt><dd><a href="https://universe-hub-one.vercel.app/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--rule)">universe-hub-one.vercel.app ↗</a></dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <!-- seeding -->
-        <article class="entry rev">
-          <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/sample-manager.jpg" data-cap="샘플 관리 · 시딩 요청 보드" data-note="업체별 후보 상품을 고르면 요청 메시지가 완성되고, 선택한 상품 사진이 한 장으로 합쳐집니다." aria-label="샘플 관리 시딩 보드 화면 크게 보기">
-              <img src="assets/sample-manager.jpg" alt="샘플 관리 시딩 요청 보드 화면 캡처" width="1200" height="624" loading="lazy" decoding="async">
-              <figcaption><span>샘플 관리 · 요청 보드</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-          </div>
-          <div class="entry-body">
-            <div class="e-head"><span class="e-idx">02</span><span class="e-period">상시 운영</span></div>
-            <h3>시딩 · DM 자동화 파이프라인</h3>
-            <p class="role">인플루언서 캠페인 운영 흐름</p>
-            <p class="desc">DM 성격 분류 → 유료 단가 가이드 룰 엔진 → 이슈보드 시트 → 슬랙 자동 보고. 실제 외주 캠페인에서 매주 돌아가는 흐름입니다.</p>
-            <ul>
-              <li>수락·질문·거절·보류로 DM을 나눠 응대 순서 정리</li>
-              <li>담당자가 바뀌어도 같은 기준이 되도록 <b>단가 룰 엔진</b> 구축</li>
-              <li>이슈보드 시트와 슬랙 자동 보고로 캠페인 상태 추적</li>
-              <li>광고성 정보 사전 동의 2종, 야간(21–08시) 발송 금지, 수신거부 즉시 반영</li>
-              <li>DM은 자동 전송 없이 <b>복사·체크까지만</b>, 전화는 직접</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- agent office -->
-        <article class="entry">
-          <div class="entry-media">
-            <figure class="shot" tabindex="0" role="button" data-src="assets/agent-office.jpg" data-cap="에이전트 오피스" data-note="부서 4개 · 자리 14개 · 날짜별 업무 파이프. 누가 누구에게 일을 넘겼는지 한 화면에서 봅니다." aria-label="에이전트 오피스 화면 크게 보기">
-              <img src="assets/agent-office.jpg" alt="에이전트 오피스 픽셀 사무실과 업무 파이프 화면 캡처" width="1200" height="624" loading="lazy" decoding="async">
-              <figcaption><span>에이전트 오피스</span><span class="z">크게 보기</span></figcaption>
-            </figure>
-          </div>
-          <div class="entry-body">
-            <div class="e-head"><span class="e-idx">03</span><span class="e-period">상시 운영</span></div>
-            <h3>에이전트 오피스</h3>
-            <p class="role">혼자 일하는 사업장을 14명이 일하는 사무실처럼</p>
-            <p class="desc">일은 저에게만 쌓이는데 사람을 볼 수는 없는 상태에서, 역할을 나누고 넘기는 일을 눈에 보이게 만드는 것이 목표였습니다.</p>
-            <ul>
-              <li>콘텐츠 스튜디오·마케팅/외주·커머스·경영지원/개발 <b>부서 4개·자리 14개</b> 역할 정의</li>
-              <li>날짜별 업무 파이프 — 대표·담당자로 나눠 인수인계 추적</li>
-              <li>슬랙 #업무분장의 최근 글을 읽어 할 일·진행·완료로 자동 분류</li>
-            </ul>
-            <dl class="meta">
-              <div><dt>Stack</dt><dd>Claude 아티팩트 · Slack · 노션/시트</dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <!-- landings -->
+        <!-- 05 seeding -->
         <article class="entry wide">
           <div class="entry-body">
-            <div class="e-head"><span class="e-idx">04</span><span class="e-period">2026</span></div>
-            <h3>랜딩 · 제안 페이지</h3>
-            <p class="role">업종별 제안서를 웹으로 · 기획·카피·UI·구현</p>
-            <p class="desc">PDF 제안서 대신 링크로 여는 페이지를 만들었습니다. 상대가 바로 열어 보고, 문의는 그 자리에서 남길 수 있어 제안과 상담 사이의 이탈을 줄이는 구성입니다.</p>
+            <div class="e-head"><span class="e-idx">05</span><span class="e-period">상시</span></div>
+            <h3>인플루언서 시딩 · DM 실무</h3>
+            <p class="role">캠페인 후보 정리부터 컨택·응대·보고까지</p>
+            <p class="desc">화장품·생활용품 시딩 캠페인을 운영했습니다. 좋은 계정을 찾는 일부터 DM을 주고받고, 진행 상황을 정리해 보고하는 일까지 직접 했습니다. 응대가 밀리면 캠페인이 늦어지기 때문에, 받은 DM을 성격별로 나눠 두고 순서대로 처리하는 방식을 씁니다.</p>
             <ul>
-              <li>업종별 랜딩 3종(병의원 · 1인샵/카페 · 크리에이터)과 12화면 관리 프로토타입</li>
-              <li>상담 신청 폼과 전환 추적까지 한 링크로 연결</li>
-              <li>결과를 약속하지 않는 문구, 근거 중심 구성</li>
+              <li>캠페인에 맞는 계정을 찾아 리스트업하고, 컨택 문구 작성</li>
+              <li>들어온 DM을 수락·질문·거절·보류로 나눠 <b>응대 순서</b> 정리</li>
+              <li>담당자가 바뀌어도 기준이 같도록 단가 기준표를 만들어 둠</li>
+              <li>이슈보드와 슬랙으로 진행 상황 공유, 주간 단위 보고</li>
+              <li>광고성 정보 사전 동의, 야간(21–08시) 발송 금지, 수신거부 즉시 반영</li>
+              <li>DM은 자동 발송 없이 문구 확인 후 직접 보내고, 전화 응대는 직접 함</li>
             </ul>
           </div>
-          <div class="entry-media">
-            <div class="gallery">
-              <figure class="shot" tabindex="0" role="button" data-src="assets/clinic-web.jpg" data-cap="업종별 제안 페이지 · 병의원" data-note="업종마다 다른 제안 내용을 PDF 대신 링크로 여는 페이지로 옮겼습니다." aria-label="병의원 제안 페이지 크게 보기">
-                <img src="assets/clinic-web.jpg" alt="업종별 제안 페이지 병의원 시안 캡처" width="1200" height="624" loading="lazy" decoding="async">
-                <figcaption><span>제안 · 병의원</span><span class="z">크게</span></figcaption>
-              </figure>
-              <figure class="shot" tabindex="0" role="button" data-src="assets/celuvie-ax.jpg" data-cap="업무 자동화 진단 랜딩" data-note="반복 업무를 숫자로 보여 주고 진단 신청으로 이어지게 만든 첫 화면." aria-label="업무 자동화 진단 랜딩 크게 보기">
-                <img src="assets/celuvie-ax.jpg" alt="업무 자동화 진단 랜딩 시안 캡처" width="1200" height="624" loading="lazy" decoding="async">
-                <figcaption><span>랜딩 · 자동화 진단</span><span class="z">크게</span></figcaption>
-              </figure>
-              <figure class="shot" tabindex="0" role="button" data-src="assets/outsourcing-landing.jpg" data-cap="외주 서비스 소개 페이지" data-note="서비스 범위와 진행 방식을 먼저 밝히고, 상담 신청까지 한 흐름으로 연결했습니다." aria-label="외주 서비스 소개 페이지 크게 보기">
-                <img src="assets/outsourcing-landing.jpg" alt="외주 서비스 소개 페이지 시안 캡처" width="1200" height="594" loading="lazy" decoding="async">
-                <figcaption><span>랜딩 · 외주 서비스</span><span class="z">크게</span></figcaption>
-              </figure>
-            </div>
-          </div>
         </article>
-
-        <div class="note">
-          <h4>영상 AI 파이프라인</h4>
-          <p>Runway·Kling으로 컷을 만들고 Edits·캡컷으로 마무리하는 흐름을 템플릿으로 고정했습니다. 같은 퀄리티 기준으로 편집 리드타임을 반나절에서 12분대로 줄였고, 남는 시간은 기획과 검수에 다시 씁니다.</p>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- ─────────── 04 approach ─────────── -->
-  <section id="approach">
+  <!-- ─────────── 03 channels ─────────── -->
+  <section id="channels">
     <div class="wrap sec">
-      <div class="sec-side reveal"><span class="num">04</span><span class="lbl">일하는 방식</span></div>
+      <div class="sec-side reveal"><span class="num">03</span><span class="lbl">채널</span></div>
       <div class="reveal">
-        <h2>도구보다 원칙을 먼저 둡니다</h2>
-        <p class="lead">AI는 속도를, 사람은 판단을 맡습니다. 규제가 있는 영역은 표현의 선을 먼저 확인합니다.</p>
+        <h2>직접 운영하는 채널</h2>
+        <p class="lead">회사 채널과 별개로 개인 채널과 쇼핑몰 채널을 직접 운영하고 있습니다. 채널마다 말투와 사진 톤을 다르게 가져가는 연습을 여기서 합니다.</p>
+
+        <article class="entry">
+          <div class="entry-media">
+            <figure class="shot" tabindex="0" role="button" data-src="assets/feed-life.jpg" data-cap="개인 라이프스타일 채널 · 피드" data-note="기록 루틴, 집에서 하는 일상, 피부·관리 이야기를 릴스와 피드로 만들고 있습니다." aria-label="개인 채널 피드 화면 크게 보기">
+              <img src="assets/feed-life.jpg" alt="개인 라이프스타일 채널 피드 캡처" width="951" height="405" loading="lazy" decoding="async">
+              <figcaption><span>개인 채널 · 피드</span><span class="z">크게 보기</span></figcaption>
+            </figure>
+            <figure class="shot" tabindex="0" role="button" data-src="assets/feed-shop.jpg" data-cap="쇼핑몰 브랜드 채널 · 룩북" data-note="신상품 룩북과 코디 릴스. 브랜드 무드에 맞춰 톤과 타이포를 잡았습니다." aria-label="쇼핑몰 채널 피드 화면 크게 보기">
+              <img src="assets/feed-shop.jpg" alt="쇼핑몰 브랜드 채널 룩북 피드 캡처" width="951" height="595" loading="lazy" decoding="async">
+              <figcaption><span>쇼핑몰 채널 · 룩북</span><span class="z">크게 보기</span></figcaption>
+            </figure>
+          </div>
+          <div class="entry-body">
+            <div class="e-head"><span class="e-idx">01</span><span class="e-period">현재</span></div>
+            <h3>개인 라이프스타일 채널</h3>
+            <p class="role">팔로워 1.5만 · 기획 · 촬영 · 편집 · 업로드</p>
+            <ul>
+              <li>릴스와 쇼츠를 직접 기획하고 촬영·편집해서 올립니다</li>
+              <li>브랜드 협업 제안과 응대, 시즌 캠페인 기획</li>
+              <li>노션 콘텐츠 캘린더로 채널별 일정과 상태를 한곳에서 관리</li>
+              <li>메인 채널과 서브 채널을 이어 붙이는 시즌 기획</li>
+            </ul>
+
+            <div class="e-head" style="margin-top:34px"><span class="e-idx">02</span><span class="e-period">현재</span></div>
+            <h3>쇼핑몰 브랜드 콘텐츠</h3>
+            <p class="role">룩북 · 코디 릴스, 채용공고 디자인</p>
+            <ul>
+              <li>브랜드 인스타그램 콘텐츠 기획·촬영·편집</li>
+              <li>신상품 룩북과 코디 릴스 제작, 시즌별 톤 정리</li>
+              <li>채용공고 4장 슬라이드 디자인 — 브랜드 무드에 맞춘 톤과 타이포</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── 04 strengths ─────────── -->
+  <section id="strengths">
+    <div class="wrap sec">
+      <div class="sec-side reveal"><span class="num">04</span><span class="lbl">강점과 일하는 방식</span></div>
+      <div class="reveal">
+        <h2>제가 잘하는 일</h2>
+        <p class="lead">채용 공고에서 자주 보는 항목들 위주로 적었습니다.</p>
         <div class="approach">
-          <ol class="principles" style="margin-top:32px">
-            <li><div><b>초안은 AI, 판단은 사람</b><p>리서치와 초안은 AI로 속도를 내고, 최종 문구 검수와 판단은 직접 합니다.</p></div></li>
-            <li><div><b>승인 지점을 남긴다</b><p>자동화 흐름에 사람이 확인하는 단계를 두고, 되돌릴 수 없는 작업은 보류한 뒤 확인합니다.</p></div></li>
-            <li><div><b>규제의 선을 먼저 본다</b><p>의료광고 심의·광고성 정보 규정이 있는 영역은 표현의 한계를 먼저 확인합니다.</p></div></li>
-            <li><div><b>키와 개인정보는 분리</b><p>자격 증명과 개인정보를 분리해 보관하고, 화면 공유 시 민감 정보를 뺍니다.</p></div></li>
+          <ol class="principles">
+            <li><div><b>콘텐츠 기획</b><p>무엇을 찍을지 정하는 일을 좋아합니다. 책과 영상에서 모아 둔 재료로 첫 장면과 구성을 잡고, 끝까지 보게 만드는 순서를 짭니다.</p></div></li>
+            <li><div><b>채널별 말투</b><p>병원, 쇼핑몰, 개인 채널은 말투가 다릅니다. 같은 내용도 채널에 맞게 다시 씁니다. 어려운 말은 빼고 읽는 사람 기준으로 고칩니다.</p></div></li>
+            <li><div><b>숫자 확인</b><p>광고를 돌린 뒤에는 매체별로 어디서 들어왔는지 봅니다. 잘 된 소재는 이유를 적어 두고 다음 소재에 반영합니다.</p></div></li>
+            <li><div><b>마감과 보고</b><p>촬영·편집·업로드 일정을 캘린더로 관리하고, 진행 상황을 먼저 공유합니다. 재택과 비대면은 슬랙·노션으로 주고받는 데 익숙합니다.</p></div></li>
           </ol>
-          <div class="tools" style="margin-top:32px">
-            <h3>Tools</h3>
+          <div class="tools">
+            <h3>업무 툴</h3>
             <dl>
-              <div><dt>AI</dt><dd>Claude · Claude Code · DeepSeek · Runway · Kling</dd></div>
-              <div><dt>제작</dt><dd>Photoshop · Figma · Premiere · CapCut · Edits</dd></div>
-              <div><dt>연동</dt><dd>Notion API · Slack · Google Calendar API · Vercel · GitHub</dd></div>
               <div><dt>광고</dt><dd>Meta Ads · Google Ads · Kakao · Naver · SEO</dd></div>
+              <div><dt>제작</dt><dd>Photoshop · Figma · Premiere · CapCut · Edits</dd></div>
+              <div><dt>문서·협업</dt><dd>Notion · Slack · Google Workspace</dd></div>
+              <div><dt>영상 AI</dt><dd>Runway · Kling — 장면이 필요할 때 씁니다</dd></div>
             </dl>
           </div>
+        </div>
+
+        <div class="worklog">
+          <p>일정과 할 일, 기록을 한 화면에 모아 쓰고 있습니다. 손으로 옮겨 적던 시간이 줄어서 그만큼 기획과 검수에 시간을 더 씁니다. 화면에 보이는 개인 일정은 가려 두었습니다.</p>
+          <figure class="shot" tabindex="0" role="button" data-src="assets/zniverse-hub.jpg" data-cap="일정 관리 화면 · 주간 보기" data-note="하루·주·월 단위로 시간을 나눠 쓰는 화면입니다. 개인 일정은 흐림 처리했습니다." aria-label="일정 관리 화면 크게 보기">
+            <img src="assets/zniverse-hub.jpg" alt="주간 일정 관리 화면 (개인 일정은 흐림 처리)" width="1600" height="835" loading="lazy" decoding="async">
+            <figcaption><span>일정 관리 · 주간 보기</span><span class="z">크게 보기</span></figcaption>
+          </figure>
         </div>
       </div>
     </div>
@@ -646,14 +562,13 @@
     <div class="wrap sec">
       <div class="sec-side reveal"><span class="num">05</span><span class="lbl">연락</span></div>
       <div class="reveal">
-        <h2>이야기가 있다면<br>편하게 연락 주세요.</h2>
-        <p>채용 제안과 협업 문의 모두 괜찮습니다. 이 페이지에 담지 못한 작업과 경력은 요청 주시면 정리해서 보내드립니다.</p>
+        <h2>함께 일해 보실 수 있습니다.</h2>
+        <p>채용 제안과 협업 문의 모두 괜찮습니다. 이 페이지에 다 담지 못한 작업과 경력은 요청 주시면 정리해서 보내드립니다.</p>
         <div class="contact-list">
           <a href="mailto:imim7274@gmail.com"><i>Email</i><em>imim7274@gmail.com</em><span class="go">메일 쓰기 ↗</span></a>
           <a href="tel:+821062860236"><i>Phone</i><em>010-6286-0236</em><span class="go">전화 ↗</span></a>
-          <a href="https://www.instagram.com/zearnzn_/" target="_blank" rel="noopener"><i>Instagram</i><em>@zearnzn_</em><span class="go">열기 ↗</span></a>
-          <a href="https://www.notion.so/42dcb10ce56b811fb37aef37f1dc9d53" target="_blank" rel="noopener"><i>Notion</i><em>노션 원본 포트폴리오</em><span class="go">열기 ↗</span></a>
           <span><i>Based</i><em>서울 종로 · Seoul</em><span class="go"></span></span>
+          <span><i>Work</i><em>주 2~3일 내근 + 재택 · 요일과 시간은 조율 가능</em><span class="go"></span></span>
         </div>
       </div>
     </div>
@@ -685,7 +600,7 @@
   /* scroll progress + active nav */
   var pbar = document.getElementById("pbar");
   var navLinks = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
-  var ids = ["about", "work", "make", "approach", "contact"];
+  var ids = ["about", "work", "channels", "strengths", "contact"];
   var sections = ids.map(function (id) { return document.getElementById(id); });
 
   function onScroll() {
