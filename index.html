@@ -163,10 +163,11 @@
   .career tr.now td.company{color:var(--accent)}
   .career-note{margin:12px 0 0;font-size:11.5px;color:var(--faint);line-height:1.7}
   @media (max-width:700px){
-    .career col.c-period,.career col.c-company{width:auto}
-    .career thead{display:none}
+    .career table,.career tbody{display:block;table-layout:auto;width:100%}
+    .career colgroup,.career thead{display:none}
     .career tbody tr{display:block;padding:13px 0;border-top:1px solid var(--rule-soft)}
-    .career td{display:block;padding:0;border:0}
+    .career tbody tr:first-child{border-top:0;padding-top:0}
+    .career td{display:block;padding:0;border:0;max-width:100%}
     .career td.period{padding:0 0 3px;font-size:9.5px}
     .career td.company{padding:0 0 2px;font-size:14px}
     .career td.duty{font-size:12.5px;line-height:1.6}
